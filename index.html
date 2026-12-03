@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>CRYK — How about a walk and talk? | Lyrics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #f7f2e7;
+        --bg-soft: #efe7d6;
+        --ink: #33383a;
+        --ink-soft: #5c625f;
+        --ink-faint: #8a8d86;
+        --teal: #2f6a63;
+        --teal-deep: #24544e;
+        --line: #d9d0bc;
+        --card: #fbf8f1;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #1d2b29;
+          --bg-soft: #243633;
+          --ink: #ece7da;
+          --ink-soft: #c3c8bd;
+          --ink-faint: #93a09a;
+          --teal: #7fb8ad;
+          --teal-deep: #a8d2c8;
+          --line: #3a4c48;
+          --card: #22322f;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Hiragino Sans",
+          "Yu Gothic", "Noto Sans JP", sans-serif;
+        -webkit-font-smoothing: antialiased;
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* ---------- Hero ---------- */
+      header {
+        text-align: center;
+        padding: 64px 24px 40px;
+      }
+      .artist {
+        font-family: "Caveat", cursive;
+        font-weight: 700;
+        font-size: clamp(64px, 18vw, 96px);
+        line-height: 1;
+        letter-spacing: 0.04em;
+        color: var(--teal-deep);
+        margin: 0;
+        transform: rotate(-2deg);
+      }
+      .album-title {
+        font-family: "Caveat", cursive;
+        font-weight: 600;
+        font-size: clamp(26px, 7vw, 36px);
+        line-height: 1.25;
+        color: var(--ink-soft);
+        margin: 14px 0 0;
+        transform: rotate(-1.5deg);
+      }
+      .hero-rule {
+        width: 56px;
+        height: 2px;
+        background: var(--teal);
+        border: none;
+        margin: 34px auto 0;
+        opacity: 0.7;
+      }
+      .hero-note {
+        margin: 18px 0 0;
+        font-size: 13px;
+        letter-spacing: 0.28em;
+        color: var(--ink-faint);
+      }
+
+      /* ---------- Track list ---------- */
+      nav.tracklist {
+        padding: 8px 0 8px;
+      }
+      nav.tracklist ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+      }
+      nav.tracklist li { margin: 2px 0; }
+      nav.tracklist a {
+        display: inline-flex;
+        align-items: baseline;
+        gap: 12px;
+        min-height: 44px;
+        padding: 8px 16px;
+        color: var(--ink-soft);
+        text-decoration: none;
+        font-size: 17px;
+        letter-spacing: 0.06em;
+        border-radius: 4px;
+      }
+      nav.tracklist a .no {
+        font-size: 12px;
+        letter-spacing: 0.2em;
+        color: var(--teal);
+        font-weight: 700;
+      }
+      nav.tracklist a:active,
+      nav.tracklist a:hover {
+        color: var(--teal-deep);
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        text-decoration-thickness: 1px;
+      }
+
+      /* ---------- Songs ---------- */
+      main { padding-bottom: 8px; }
+      section.song {
+        padding: 52px 0 8px;
+        scroll-margin-top: 24px;
+      }
+      .song-head {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 14px;
+        margin-bottom: 30px;
+      }
+      .song-head .no {
+        font-family: "Caveat", cursive;
+        font-size: 30px;
+        font-weight: 700;
+        color: var(--teal);
+        line-height: 1;
+      }
+      .song-head h2 {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+      }
+      .lyrics p {
+        margin: 0 0 1.9em;
+        font-size: 17px;
+        line-height: 2.05;
+        letter-spacing: 0.04em;
+      }
+      .lyrics p:last-child { margin-bottom: 0; }
+
+      /* ---------- Credits ---------- */
+      footer {
+        margin-top: 64px;
+        background: var(--bg-soft);
+        padding: 48px 0 56px;
+      }
+      footer .credits-title {
+        font-family: "Caveat", cursive;
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--teal-deep);
+        margin: 0 0 22px;
+        transform: rotate(-1.5deg);
+        display: inline-block;
+      }
+      .credits p {
+        margin: 0 0 1.5em;
+        font-size: 14px;
+        line-height: 1.9;
+        letter-spacing: 0.05em;
+        color: var(--ink-soft);
+      }
+      .credits p:last-child { margin-bottom: 0; }
+      .copyright {
+        margin-top: 40px;
+        font-size: 12px;
+        letter-spacing: 0.18em;
+        color: var(--ink-faint);
+        text-align: center;
+      }
+      .top-link {
+        display: block;
+        text-align: center;
+        margin-top: 28px;
+      }
+      .top-link a {
+        display: inline-block;
+        min-height: 44px;
+        padding: 10px 20px;
+        color: var(--teal);
+        font-size: 14px;
+        letter-spacing: 0.12em;
+        text-decoration: none;
+      }
+      .top-link a:hover { text-decoration: underline; text-underline-offset: 5px; }
+
+      @media (min-width: 720px) {
+        header { padding-top: 88px; }
+        .lyrics p { font-size: 18px; }
+        .song-head h2 { font-size: 27px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header id="top">
+      <p class="artist">CRYK</p>
+      <p class="album-title">How about a walk and talk?</p>
+      <hr class="hero-rule" />
+      <p class="hero-note">L Y R I C S</p>
+    </header>
+
+    <div class="wrap">
+      <nav class="tracklist" aria-label="収録曲">
+        <ul>
+          <li><a href="#track1"><span class="no">01</span>眠らない街</a></li>
+          <li><a href="#track2"><span class="no">02</span>fog</a></li>
+          <li><a href="#track3"><span class="no">03</span>ありのままで</a></li>
+        </ul>
+      </nav>
+
+      <main>
+        <section class="song" id="track1">
+          <div class="song-head">
+            <span class="no">1</span>
+            <h2>眠らない街</h2>
+          </div>
+          <div class="lyrics">
+            <p>あの眠らない街の中で<br />騒がしい鼓動が<br />笑っていた僕たちに<br />始まりを告げた</p>
+            <p>変えられないような出来事も<br />変えられそうな気がした</p>
+            <p>瞳を閉じれば踊り出すような雨の音<br />遮る声が響いていた窓に映る<br />記憶が思い出になるの</p>
+            <p>変えられないような出来事は<br />過ぎて行く日々に置き去りにして</p>
+            <p>瞳を閉じれば踊り出すような雨の音<br />遮る声が響いていた窓に映る<br />記憶を</p>
+            <p>忘れてしまえば思い出すこともないのに<br />高鳴る声は響いていた窓に映る<br />記憶が思い出になる</p>
+            <p>あの眠らない街の中で<br />結末が迎えにきた</p>
+          </div>
+        </section>
+
+        <section class="song" id="track2">
+          <div class="song-head">
+            <span class="no">2</span>
+            <h2>fog</h2>
+          </div>
+          <div class="lyrics">
+            <p>怖いのかい　ここで会った何者かは　自分次第<br />たった数ミリ 掛け違っただけだろう<br />また見失った</p>
+            <p>動揺していくバイアスだらけの<br />行動で腐ったって<br />もうどうしたってマイナスだらけの感情で<br />また見失ったんだ</p>
+            <p>食いしばった者たちへ<br />言霊を　弔いを<br />矛のような正直を　ふりかざす<br />ウソみたいだ</p>
+            <p>動揺していくバイアスだらけの<br />行動で腐ったって<br />もうどうしたってマイナスだらけの感情で<br />また見失ったんだ</p>
+            <p>動揺していくバイアスだらけの<br />行動で腐ったって<br />もうどうしたってマイナスだらけの感情で<br />また</p>
+            <p>無にしない　でも（高揚していくバイアスで）<br />自分次第だ<br />何も無い　でも（好調していくマイナスでも）<br />お前次第だ</p>
+            <p>灰になった者たちへ<br />言霊を　弔いを…<br />ユメのような　現実が<br />回り出す　回り出す</p>
+            <p>気がしたけど　来やしないけど<br />伝えたいなら…</p>
+          </div>
+        </section>
+
+        <section class="song" id="track3">
+          <div class="song-head">
+            <span class="no">3</span>
+            <h2>ありのままで</h2>
+          </div>
+          <div class="lyrics">
+            <p>ずっと歩いていた<br />道を外れないように</p>
+            <p>今日もまた出来なかった<br />言い訳ばかりしてる<br />逃げてる　戦うことから</p>
+            <p>窓を濡らす雨の音が<br />時間を埋めて涙を隠していた<br />向き合うため語り明かそう<br />ありのままで生きていく難しさを<br />部屋の隅で聞こえる足音<br />逃げてばかり時間が過ぎていくだけ</p>
+            <p>新しい靴を履いて<br />白紙の地図を広げてみる<br />ずっと歩いて行こう<br />道を外れないように</p>
+            <p>窓を濡らす雨の音が<br />時間を埋めて涙を隠していた<br />歩きながら今日も話そう<br />ありのままで生きていく難しさを</p>
+            <p>今を上手く笑えてないけど<br />ありのままの自分と歩いて行こう</p>
+            <p>窓の外で聞こえる足音<br />雨が止んで明日へ続いていく<br />La la la…</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <div class="wrap">
+        <p class="credits-title">Credits</p>
+        <div class="credits">
+          <p>Produced by CRYK<br />All Music &amp; Lyrics by CRYK</p>
+          <p>Vo &amp; Ba : Chihiro Ishida<br />Gt &amp; Cho : Keisuke Hosogai<br />Dr : runrun</p>
+          <p>Recording &amp; Mixing by Akira Inada<br />Mastered by Akira Inada</p>
+          <p>Recorded at Yotsubashi LM Studio</p>
+          <p>Art Direction by Chihiro Ishida</p>
+        </div>
+        <p class="top-link"><a href="#top">↑ ページの先頭へ</a></p>
+        <p class="copyright">CRYK — How about a walk and talk?</p>
+      </div>
+    </footer>
+  </body>
+</html>
